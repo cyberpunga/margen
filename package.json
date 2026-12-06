@@ -1,60 +1,21 @@
 {
-  "name": "cumatron",
+  "name": "cumatron-reloaded",
   "private": true,
-  "description": "Bot, refrigerador, poeta.",
   "version": "0.1.0",
-  "author": "@cyberpunga",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
   "dependencies": {
-    "@apollo/client": "^3.0.0-beta.48",
-    "@fontsource/press-start-2p": "^4.5.1",
-    "@fontsource/raleway": "^4.5.3",
-    "@piducancore/gl33ch": "^0.0.1",
-    "@react-spring/three": "^9.4.2",
-    "@react-spring/web": "^9.4.2",
-    "@react-three/drei": "^8.8.1",
-    "@react-three/fiber": "^7.0.26",
-    "cloudinary": "^1.21.0",
-    "gatsby": "^2.15.14",
-    "gatsby-plugin-manifest": "^2.2.16",
-    "gatsby-plugin-react-helmet": "^3.1.7",
-    "gatsby-source-cloudinary": "^0.1.14",
-    "gatsby-theme-apollo": "^3.0.2",
-    "gleech": "^0.1.0",
-    "graphql": "^15.0.0",
-    "graphql-request": "^4.0.0",
-    "isomorphic-fetch": "^2.2.1",
-    "node-wit": "^6.0.1",
-    "pdfkit": "^0.11.0",
-    "prop-types": "^15.7.2",
-    "react": "^16.9.0",
-    "react-dom": "^16.9.0",
-    "react-feather": "^2.0.8",
-    "react-helmet": "^5.2.1",
-    "telegraf": "^3.38.0",
-    "telegraf-wit": "^2.1.0",
-    "three": "^0.137.5",
-    "twitter-autohook": "^1.7.2",
-    "twitter-lite": "^0.14.0"
+    "@huggingface/transformers": "^3.8.1",
+    "pdfjs-dist": "^5.4.624",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "prettier": "^1.18.2"
-  },
-  "keywords": [
-    "gatsby"
-  ],
-  "license": "MIT",
-  "scripts": {
-    "build": "gatsby build",
-    "start": "gatsby develop",
-    "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "serve": "gatsby serve",
-    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\""
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/cyberpunga/cumatron"
-  },
-  "bugs": {
-    "url": "https://github.com/cyberpunga/cumatron/issues"
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
   }
 }
