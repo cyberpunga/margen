@@ -32,6 +32,8 @@
 .passage-meta span:nth-child(2) { color: #9b9a92; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .passage-card p { color: #d6d4cc; font-size: 13px; line-height: 1.6; }
 .compose-button { min-height: 42px; margin-top: 16px; }
+.compose-button:disabled { opacity: .55; cursor: wait; }
+.lens-note { max-width: 640px; margin: 16px 0 0; color: #aaa9a2; font-size: 12px; line-height: 1.6; }
 .poem-section { margin: 20px 0 36px; padding: 26px; background: #1c1b17; border-left: 2px solid #f2a64c; }
 .poem-section pre { white-space: pre-wrap; font: 20px/1.7 'DM Sans', sans-serif; color: #f0eee6; }
 .poem-section details { border-top: 1px solid #48453b; padding-top: 14px; color: #aaa9a2; font-size: 12px; }
@@ -40,6 +42,18 @@
 .poem-section li strong { color: #e1ded4; }
 .poem-section li p { color: #aaa9a2; }
 .memory-empty { color: #aaa9a2; font-size: 13px; }
+.wtf-section { padding: 30px 0 26px; border-top: 1px solid #383832; }
+.wtf-intro { max-width: 650px; margin: 28px 0; }
+.wtf-intro h2 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 36px); line-height: 1.12; letter-spacing: -.04em; font-weight: 500; }
+.wtf-intro p, .wtf-grid p { color: #aaa9a2; font-size: 13px; line-height: 1.7; }
+.wtf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.wtf-grid article { padding: 18px; background: #171715; border: 1px solid #32322e; }
+.wtf-grid article > span { color: #f2a64c; font: 9px 'DM Mono', monospace; letter-spacing: .08em; }
+.wtf-grid h3 { margin: 12px 0 6px; font-size: 16px; font-weight: 500; }
+.wtf-grid p { margin: 0; }
+.wtf-caveat { margin: 18px 0 0; color: #85847d; font: 9px/1.7 'DM Mono', monospace; letter-spacing: .04em; }
+.no-results { margin: 20px 0; padding: 18px; border: 1px solid #45443d; color: #d6d4cc; font-size: 13px; line-height: 1.7; }
+.no-results button { border: 0; border-bottom: 1px solid #f2a64c; padding: 2px 0; color: #f2a64c; background: transparent; font: inherit; cursor: pointer; }
 .memory-list { display: grid; gap: 0; }
 .memory-list article { display: grid; grid-template-columns: 100px 1fr; gap: 5px 14px; padding: 12px 0; border-bottom: 1px solid #292925; }
 .memory-list article span { color: #8f8e87; font: 10px 'DM Mono', monospace; }
@@ -47,4 +61,4 @@
 .memory-list article p { grid-column: 2; margin: 0; color: #aaa9a2; font-size: 12px; }
 .engine-footer { padding: 22px 0; border-top: 1px solid #383832; font-size: 9px; }
 .engine-footer span { color: #77766f; }
-@media (max-width: 620px) { .engine-page { padding-right: 16px; padding-left: 16px; } .engine-intro { padding-top: 44px; } .engine-panel { padding: 15px; } .passage-grid { grid-template-columns: 1fr; } .prompt-row { flex-direction: column; } .prompt-row button { min-height: 44px; } .panel-heading { font-size: 9px; } .memory-list article { grid-template-columns: 75px 1fr; } .engine-footer { gap: 12px; align-items: flex-start; flex-direction: column; } }
+@media (max-width: 620px) { .engine-page { padding-right: 16px; padding-left: 16px; } .engine-intro { padding-top: 44px; } .engine-panel { padding: 15px; } .passage-grid, .wtf-grid { grid-template-columns: 1fr; } .prompt-row { flex-direction: column; } .prompt-row button { min-height: 44px; } .panel-heading { font-size: 9px; } .memory-list article { grid-template-columns: 75px 1fr; } .engine-footer { gap: 12px; align-items: flex-start; flex-direction: column; } }
